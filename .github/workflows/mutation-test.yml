@@ -1,0 +1,15 @@
+name: Mutation testing
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  mutation-test:
+    uses: AidenBeus/mutcheck/.github/workflows/mutation-test.yml@v1.0.0
+    with:
+      source: calculator/calculator.go
+      packages: ./calculator
+      timeout: 30s
