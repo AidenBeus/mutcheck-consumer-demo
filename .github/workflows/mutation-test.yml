@@ -8,7 +8,7 @@ permissions:
 
 jobs:
   mutation-test:
-    uses: AidenBeus/mutcheck/.github/workflows/mutation-test.yml@v1.0.0
+    uses: AidenBeus/mutcheck/.github/workflows/mutation-test.yml@v1.0.1
     with:
       source: calculator/calculator.go
       packages: ./calculator
